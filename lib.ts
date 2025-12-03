@@ -23,6 +23,8 @@ export async function decrypt(input: string): Promise<any> {
 export async function login(formData: FormData) {
   // Verify credentials && get the user
 
+  console.log(formData.get("email"));
+
   const user = { email: formData.get("email"), name: "John" };
 
   // Create the session
